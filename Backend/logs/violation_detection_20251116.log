@@ -1,0 +1,130 @@
+2025-11-16 00:01:54,105 - __main__ - INFO - Starting CLI detection...
+2025-11-16 00:01:54,105 - core.service - INFO - Initializing Violation Detection Service...
+2025-11-16 00:01:54,208 - core.detector - INFO - YOLO model loaded from D:\VA_BQ\Yolo_v8\offence_detection_v2.pt
+2025-11-16 00:01:54,238 - core.database - INFO - Connected to SQL Server
+2025-11-16 00:01:54,240 - core.database - INFO - MySQL connection pool created
+2025-11-16 00:01:54,240 - core.service - INFO - Service initialized successfully
+2025-11-16 00:01:54,240 - core.service - INFO - Starting detection run at 2025-11-16 00:01:54.240834
+2025-11-16 00:01:54,261 - core.processor - INFO - Found 282 XML files to process
+2025-11-16 00:02:03,023 - core.database - INFO - Violation updated for OD15P0521
+2025-11-16 00:02:03,023 - core.processor - INFO - Violation recorded: OD15P0521 - without Helmet - HitID None
+2025-11-16 00:02:05,675 - core.database - INFO - Violation updated for OR15N9556
+2025-11-16 00:02:05,676 - core.processor - INFO - Violation recorded: OR15N9556 - without Helmet - HitID None
+2025-11-16 00:02:05,735 - core.database - INFO - SQL Server connection closed
+2025-11-16 00:02:05,735 - core.database - INFO - MySQL pool closed
+2025-11-16 00:02:05,735 - core.service - INFO - Service cleanup complete
+2025-11-16 00:11:56,057 - __main__ - INFO - Starting CLI detection...
+2025-11-16 00:11:56,057 - core.service - INFO - Initializing Violation Detection Service...
+2025-11-16 00:11:56,139 - core.detector - INFO - YOLO model loaded from D:\VA_BQ\Yolo_v8\offence_detection_v2.pt
+2025-11-16 00:11:56,171 - core.database - INFO - Connected to SQL Server
+2025-11-16 00:11:56,173 - core.database - INFO - MySQL connection pool created
+2025-11-16 00:11:56,173 - core.service - INFO - Service initialized successfully
+2025-11-16 00:11:56,173 - core.service - INFO - Starting detection run at 2025-11-16 00:11:56.173876
+2025-11-16 00:11:56,180 - core.processor - INFO - Found 0 XML files to process
+2025-11-16 00:11:56,181 - core.service - INFO - Detection complete: 0 violations found from 0 files in 0.01s
+2025-11-16 00:11:56,183 - core.database - INFO - SQL Server connection closed
+2025-11-16 00:11:56,183 - core.database - INFO - MySQL pool closed
+2025-11-16 00:11:56,183 - core.service - INFO - Service cleanup complete
+2025-11-16 00:14:08,309 - __main__ - INFO - Starting CLI detection...
+2025-11-16 00:14:08,309 - core.service - INFO - Initializing Violation Detection Service...
+2025-11-16 00:14:08,379 - core.detector - INFO - YOLO model loaded from D:\VA_BQ\Yolo_v8\offence_detection_v2.pt
+2025-11-16 00:14:08,406 - core.database - INFO - Connected to SQL Server
+2025-11-16 00:14:08,408 - core.database - INFO - MySQL connection pool created
+2025-11-16 00:14:08,408 - core.service - INFO - Service initialized successfully
+2025-11-16 00:14:08,408 - core.service - INFO - Starting detection run at 2025-11-16 00:14:08.408498
+2025-11-16 00:14:08,417 - core.processor - INFO - Found 282 XML files to process
+2025-11-16 00:14:08,853 - core.database - INFO - Violation inserted for OD03C2714
+2025-11-16 00:14:08,854 - core.processor - INFO - Violation recorded: OD03C2714 - without Helmet - HitID 03f3268c-622f-4440-a215-dcffa8ea81c6
+2025-11-16 00:14:10,728 - core.database - INFO - Violation inserted for OD03C2714
+2025-11-16 00:14:10,728 - core.processor - INFO - Violation recorded: OD03C2714 - without Helmet - HitID 46a437d7-63b2-497c-a177-09a780f9b85e
+2025-11-16 00:14:11,107 - core.database - INFO - Violation inserted for OD03C2714
+2025-11-16 00:14:11,107 - core.processor - INFO - Violation recorded: OD03C2714 - without Helmet - HitID 500e4a76-e28b-4e93-a2cf-ae492cf274fc
+2025-11-16 00:14:13,453 - core.database - INFO - Violation inserted for OD03C2714
+2025-11-16 00:14:13,453 - core.processor - INFO - Violation recorded: OD03C2714 - Triple riding - HitID 6f53c267-13c1-4bae-ab2e-5418696f287f
+2025-11-16 00:14:14,406 - core.database - INFO - Violation inserted for OD03C2714
+2025-11-16 00:14:14,406 - core.processor - INFO - Violation recorded: OD03C2714 - without Helmet - HitID 799ba87d-8ac5-4d46-82c5-b3344fe0d34b
+2025-11-16 00:14:15,335 - core.database - INFO - Violation updated for OD03C2714
+2025-11-16 00:14:15,335 - core.processor - INFO - Violation recorded: OD03C2714 - without Helmet - HitID 8b82d185-93c8-4274-87a8-177456272c81
+2025-11-16 00:14:16,830 - core.database - INFO - Violation inserted for OD03C2714
+2025-11-16 00:14:16,831 - core.processor - INFO - Violation recorded: OD03C2714 - without Helmet - HitID cfa18db4-8e74-48f1-8d9d-2a530cad5f15
+2025-11-16 00:14:19,441 - core.database - INFO - Violation inserted for OD03C2714
+2025-11-16 00:14:19,442 - core.processor - INFO - Violation recorded: OD03C2714 - without Helmet - HitID ff188d3a-19f0-4573-b0b8-308510349ed4
+2025-11-16 00:14:21,973 - core.database - INFO - Violation updated for OD15P0521
+2025-11-16 00:14:21,974 - core.processor - INFO - Violation recorded: OD15P0521 - without Helmet - HitID None
+2025-11-16 00:14:24,399 - core.database - INFO - Violation updated for OR15N9556
+2025-11-16 00:14:24,399 - core.processor - INFO - Violation recorded: OR15N9556 - without Helmet - HitID None
+2025-11-16 00:14:27,151 - core.database - INFO - Violation updated for OD15AA0691
+2025-11-16 00:14:27,151 - core.processor - INFO - Violation recorded: OD15AA0691 - without Helmet - HitID None
+2025-11-16 00:14:28,591 - core.database - INFO - Violation updated for OD17M7820
+2025-11-16 00:14:28,591 - core.processor - INFO - Violation recorded: OD17M7820 - without Helmet - HitID None
+2025-11-16 00:14:38,566 - core.database - INFO - Violation updated for OR15R9685
+2025-11-16 00:14:38,566 - core.processor - INFO - Violation recorded: OR15R9685 - without Helmet - HitID None
+2025-11-16 00:14:42,160 - core.database - INFO - Violation updated for OD23R5623
+2025-11-16 00:14:42,160 - core.processor - INFO - Violation recorded: OD23R5623 - without Helmet - HitID None
+2025-11-16 00:14:47,750 - core.database - INFO - Violation updated for OD15N614
+2025-11-16 00:14:47,751 - core.processor - INFO - Violation recorded: OD15N614 - without Helmet - HitID None
+2025-11-16 00:14:48,200 - core.database - INFO - Violation updated for OR15S6286
+2025-11-16 00:14:48,200 - core.processor - INFO - Violation recorded: OR15S6286 - Triple riding - HitID None
+2025-11-16 00:14:48,511 - core.database - INFO - Violation updated for OD15AC1575
+2025-11-16 00:14:48,512 - core.processor - INFO - Violation recorded: OD15AC1575 - Triple riding - HitID None
+2025-11-16 00:14:52,778 - core.database - INFO - Violation updated for OD15AA7669
+2025-11-16 00:14:52,779 - core.processor - INFO - Violation recorded: OD15AA7669 - without Helmet - HitID None
+2025-11-16 00:14:55,503 - core.database - INFO - Violation updated for OD15T1754
+2025-11-16 00:14:55,503 - core.processor - INFO - Violation recorded: OD15T1754 - without Helmet - HitID None
+2025-11-16 00:14:58,240 - core.database - INFO - Violation updated for OD15U9141
+2025-11-16 00:14:58,241 - core.processor - INFO - Violation recorded: OD15U9141 - Triple riding - HitID None
+2025-11-16 00:14:59,049 - core.database - INFO - Violation updated for OD15U4843
+2025-11-16 00:14:59,050 - core.processor - INFO - Violation recorded: OD15U4843 - without Helmet - HitID None
+2025-11-16 00:15:01,768 - core.database - INFO - Violation updated for OD1S779
+2025-11-16 00:15:01,769 - core.processor - INFO - Violation recorded: OD1S779 - without Helmet - HitID None
+2025-11-16 00:15:02,570 - core.database - INFO - Violation updated for BR1H1002
+2025-11-16 00:15:02,570 - core.processor - INFO - Violation recorded: BR1H1002 - without Helmet - HitID None
+2025-11-16 00:15:06,155 - core.database - INFO - Violation updated for OD31H8217
+2025-11-16 00:15:06,155 - core.processor - INFO - Violation recorded: OD31H8217 - without Helmet - HitID None
+2025-11-16 00:15:09,043 - core.service - INFO - Detection complete: 24 violations found from 282 files in 60.64s
+2025-11-16 00:15:09,051 - core.database - INFO - SQL Server connection closed
+2025-11-16 00:15:09,052 - core.database - INFO - MySQL pool closed
+2025-11-16 00:15:09,052 - core.service - INFO - Service cleanup complete
+2025-11-16 00:24:49,352 - core.service - INFO - Initializing Violation Detection Service...
+2025-11-16 00:24:49,403 - core.detector - INFO - YOLO model loaded from D:\VA_BQ\Yolo_v8\offence_detection_v2.pt
+2025-11-16 00:24:49,436 - core.database - INFO - Connected to SQL Server
+2025-11-16 00:24:49,439 - core.database - INFO - MySQL connection pool created
+2025-11-16 00:24:49,439 - core.service - INFO - Service initialized successfully
+2025-11-16 00:24:49,439 - __main__ - INFO - API service started
+2025-11-16 00:24:58,764 - core.service - INFO - Processing XML content at 2025-11-16 00:24:58.763952
+2025-11-16 00:27:07,998 - core.database - INFO - SQL Server connection closed
+2025-11-16 00:27:07,998 - core.database - INFO - MySQL pool closed
+2025-11-16 00:27:07,999 - core.service - INFO - Service cleanup complete
+2025-11-16 00:27:07,999 - __main__ - INFO - API service stopped
+2025-11-16 00:27:13,924 - core.service - INFO - Initializing Violation Detection Service...
+2025-11-16 00:27:13,975 - core.detector - INFO - YOLO model loaded from D:\VA_BQ\Yolo_v8\offence_detection_v2.pt
+2025-11-16 00:27:14,005 - core.database - INFO - Connected to SQL Server
+2025-11-16 00:27:14,007 - core.database - INFO - MySQL connection pool created
+2025-11-16 00:27:14,007 - core.service - INFO - Service initialized successfully
+2025-11-16 00:27:14,008 - __main__ - INFO - API service started
+2025-11-16 00:27:19,393 - core.service - INFO - Processing XML content at 2025-11-16 00:27:19.393086
+2025-11-16 00:27:19,950 - core.database - INFO - Violation updated for OD03C2714
+2025-11-16 00:27:19,950 - core.processor - INFO - Violation recorded: OD03C2714 - without Helmet - HitID 8b82d185-93c8-4274-87a8-177456272c81
+2025-11-16 00:40:11,522 - core.service - INFO - Starting detection run at 2025-11-16 00:40:11.522230
+2025-11-16 00:40:11,543 - core.processor - INFO - Found 0 XML files to process
+2025-11-16 00:40:11,543 - core.service - INFO - Detection complete: 0 violations found from 0 files in 0.02s
+2025-11-16 21:28:15,647 - core.database - INFO - SQL Server connection closed
+2025-11-16 21:28:15,647 - core.database - INFO - MySQL pool closed
+2025-11-16 21:28:15,648 - core.service - INFO - Service cleanup complete
+2025-11-16 21:28:15,648 - __main__ - INFO - API service stopped
+2025-11-16 21:28:15,648 - asyncio - ERROR - Exception in callback _ProactorBasePipeTransport._call_connection_lost()
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost()>
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-16 21:28:42,732 - core.service - INFO - Initializing Violation Detection Service...
+2025-11-16 21:28:42,819 - core.detector - INFO - YOLO model loaded from D:\VA_BQ\Yolo_v8\offence_detection_v2.pt
+2025-11-16 21:28:42,915 - core.database - INFO - Connected to SQL Server
+2025-11-16 21:28:42,918 - core.database - INFO - MySQL connection pool created
+2025-11-16 21:28:42,918 - core.service - INFO - Service initialized successfully
+2025-11-16 21:28:42,918 - api - INFO - API service started

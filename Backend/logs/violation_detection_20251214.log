@@ -1,0 +1,147 @@
+2025-12-14 01:30:38,089 - core.service - INFO - Initializing Violation Detection Service...
+2025-12-14 01:30:38,178 - core.detector - INFO - YOLO model loaded from D:\VA_BQ\Yolo_v8\offence_detection_v2.pt
+2025-12-14 01:30:39,096 - core.database - INFO - Connected to SQL Server
+2025-12-14 01:30:39,100 - core.database - INFO - MySQL connection pool created
+2025-12-14 01:30:39,100 - core.service - INFO - Service initialized successfully
+2025-12-14 01:30:39,101 - api - INFO - API service started
+2025-12-14 01:30:39,104 - core.database - INFO - SQL Server connection closed
+2025-12-14 01:30:39,113 - core.database - INFO - MySQL pool closed
+2025-12-14 01:30:39,114 - core.service - INFO - Service cleanup complete
+2025-12-14 01:30:39,114 - api - INFO - API service stopped
+2025-12-14 01:30:45,482 - core.service - INFO - Initializing Violation Detection Service...
+2025-12-14 01:30:45,571 - core.detector - INFO - YOLO model loaded from D:\VA_BQ\Yolo_v8\offence_detection_v2.pt
+2025-12-14 01:30:45,621 - core.database - INFO - Connected to SQL Server
+2025-12-14 01:30:45,626 - core.database - INFO - MySQL connection pool created
+2025-12-14 01:30:45,626 - core.service - INFO - Service initialized successfully
+2025-12-14 01:30:45,626 - api - INFO - API service started
+2025-12-14 01:31:40,860 - core.service - INFO - Initializing Violation Detection Service...
+2025-12-14 01:31:40,928 - core.detector - INFO - YOLO model loaded from D:\VA_BQ\Yolo_v8\offence_detection_v2.pt
+2025-12-14 01:31:40,972 - core.database - INFO - Connected to SQL Server
+2025-12-14 01:31:40,976 - core.database - INFO - MySQL connection pool created
+2025-12-14 01:31:40,976 - core.service - INFO - Service initialized successfully
+2025-12-14 01:31:40,977 - core.rmq_consumer - INFO - RMQ consumer started on queue=genetec-alpr-events
+2025-12-14 01:31:41,998 - core.service - INFO - Processing XML content at 2025-12-14 01:31:41.998364
+2025-12-14 01:31:44,496 - core.service - INFO - Processing XML content at 2025-12-14 01:31:44.496815
+2025-12-14 01:31:44,810 - core.service - INFO - Processing XML content at 2025-12-14 01:31:44.810311
+2025-12-14 01:31:45,089 - core.service - INFO - Processing XML content at 2025-12-14 01:31:45.089676
+2025-12-14 01:31:45,380 - core.service - INFO - Processing XML content at 2025-12-14 01:31:45.380268
+2025-12-14 01:31:45,765 - core.service - INFO - Processing XML content at 2025-12-14 01:31:45.765541
+2025-12-14 01:31:46,141 - core.service - INFO - Processing XML content at 2025-12-14 01:31:46.141738
+2025-12-14 01:31:46,490 - core.service - INFO - Processing XML content at 2025-12-14 01:31:46.490729
+2025-12-14 01:31:46,825 - core.service - INFO - Processing XML content at 2025-12-14 01:31:46.825488
+2025-12-14 01:31:47,137 - core.service - INFO - Processing XML content at 2025-12-14 01:31:47.137292
+2025-12-14 01:31:47,492 - core.service - INFO - Processing XML content at 2025-12-14 01:31:47.492879
+2025-12-14 01:31:47,853 - core.service - INFO - Processing XML content at 2025-12-14 01:31:47.853472
+2025-12-14 01:31:48,165 - core.service - INFO - Processing XML content at 2025-12-14 01:31:48.165006
+2025-12-14 01:31:48,517 - core.service - INFO - Processing XML content at 2025-12-14 01:31:48.517291
+2025-12-14 01:31:48,865 - core.service - INFO - Processing XML content at 2025-12-14 01:31:48.865208
+2025-12-14 01:31:49,359 - core.service - INFO - Processing XML content at 2025-12-14 01:31:49.358977
+2025-12-14 01:31:49,757 - core.service - INFO - Processing XML content at 2025-12-14 01:31:49.757341
+2025-12-14 01:31:50,096 - core.service - INFO - Processing XML content at 2025-12-14 01:31:50.096198
+2025-12-14 01:31:50,555 - core.service - INFO - Processing XML content at 2025-12-14 01:31:50.555154
+2025-12-14 01:31:50,994 - core.service - INFO - Processing XML content at 2025-12-14 01:31:50.994255
+2025-12-14 01:31:51,448 - core.service - INFO - Processing XML content at 2025-12-14 01:31:51.448794
+2025-12-14 01:31:51,890 - core.service - INFO - Processing XML content at 2025-12-14 01:31:51.890128
+2025-12-14 01:31:52,492 - core.service - INFO - Processing XML content at 2025-12-14 01:31:52.492818
+2025-12-14 01:31:52,873 - core.service - INFO - Processing XML content at 2025-12-14 01:31:52.873538
+2025-12-14 01:31:53,307 - core.service - INFO - Processing XML content at 2025-12-14 01:31:53.307050
+2025-12-14 01:31:53,737 - core.service - INFO - Processing XML content at 2025-12-14 01:31:53.737822
+2025-12-14 01:31:54,130 - core.service - INFO - Processing XML content at 2025-12-14 01:31:54.130383
+2025-12-14 01:31:54,499 - core.service - INFO - Processing XML content at 2025-12-14 01:31:54.499706
+2025-12-14 01:31:54,880 - core.service - INFO - Processing XML content at 2025-12-14 01:31:54.880401
+2025-12-14 01:31:55,198 - core.service - INFO - Processing XML content at 2025-12-14 01:31:55.198467
+2025-12-14 01:31:55,561 - core.service - INFO - Processing XML content at 2025-12-14 01:31:55.561732
+2025-12-14 01:31:56,040 - core.service - INFO - Processing XML content at 2025-12-14 01:31:56.040197
+2025-12-14 01:31:56,541 - core.service - INFO - Processing XML content at 2025-12-14 01:31:56.541356
+2025-12-14 01:31:57,071 - core.service - INFO - Processing XML content at 2025-12-14 01:31:57.071102
+2025-12-14 01:31:57,521 - core.service - INFO - Processing XML content at 2025-12-14 01:31:57.521632
+2025-12-14 01:31:57,932 - core.service - INFO - Processing XML content at 2025-12-14 01:31:57.932810
+2025-12-14 01:31:58,359 - core.service - INFO - Processing XML content at 2025-12-14 01:31:58.359840
+2025-12-14 01:31:58,785 - core.service - INFO - Processing XML content at 2025-12-14 01:31:58.785533
+2025-12-14 01:31:59,205 - core.service - INFO - Processing XML content at 2025-12-14 01:31:59.205773
+2025-12-14 01:31:59,574 - core.service - INFO - Processing XML content at 2025-12-14 01:31:59.574721
+2025-12-14 01:32:00,019 - core.service - INFO - Processing XML content at 2025-12-14 01:32:00.019575
+2025-12-14 01:32:00,443 - core.service - INFO - Processing XML content at 2025-12-14 01:32:00.443570
+2025-12-14 01:32:00,793 - core.service - INFO - Processing XML content at 2025-12-14 01:32:00.793106
+2025-12-14 01:32:01,134 - core.service - INFO - Processing XML content at 2025-12-14 01:32:01.133940
+2025-12-14 01:32:01,532 - core.service - INFO - Processing XML content at 2025-12-14 01:32:01.531966
+2025-12-14 01:32:01,970 - core.service - INFO - Processing XML content at 2025-12-14 01:32:01.970032
+2025-12-14 01:32:02,367 - core.service - INFO - Processing XML content at 2025-12-14 01:32:02.367021
+2025-12-14 01:32:02,742 - core.service - INFO - Processing XML content at 2025-12-14 01:32:02.742357
+2025-12-14 01:32:03,117 - core.service - INFO - Processing XML content at 2025-12-14 01:32:03.116938
+2025-12-14 01:32:03,555 - core.service - INFO - Processing XML content at 2025-12-14 01:32:03.555035
+2025-12-14 01:32:04,035 - core.service - INFO - Processing XML content at 2025-12-14 01:32:04.035050
+2025-12-14 01:32:04,420 - core.service - INFO - Processing XML content at 2025-12-14 01:32:04.420911
+2025-12-14 01:32:04,778 - core.service - INFO - Processing XML content at 2025-12-14 01:32:04.778469
+2025-12-14 01:32:05,141 - core.service - INFO - Processing XML content at 2025-12-14 01:32:05.141767
+2025-12-14 01:32:05,574 - core.service - INFO - Processing XML content at 2025-12-14 01:32:05.574016
+2025-12-14 01:32:05,921 - core.service - INFO - Processing XML content at 2025-12-14 01:32:05.921649
+2025-12-14 01:32:06,213 - core.service - INFO - Processing XML content at 2025-12-14 01:32:06.213209
+2025-12-14 01:32:06,613 - core.service - INFO - Processing XML content at 2025-12-14 01:32:06.613156
+2025-12-14 01:32:06,931 - core.service - INFO - Processing XML content at 2025-12-14 01:32:06.931315
+2025-12-14 01:32:07,296 - core.service - INFO - Processing XML content at 2025-12-14 01:32:07.296135
+2025-12-14 01:32:07,654 - core.service - INFO - Processing XML content at 2025-12-14 01:32:07.654344
+2025-12-14 01:32:08,116 - core.service - INFO - Processing XML content at 2025-12-14 01:32:08.116619
+2025-12-14 01:32:08,530 - core.service - INFO - Processing XML content at 2025-12-14 01:32:08.530244
+2025-12-14 01:32:08,964 - core.service - INFO - Processing XML content at 2025-12-14 01:32:08.964943
+2025-12-14 01:32:09,358 - core.service - INFO - Processing XML content at 2025-12-14 01:32:09.358408
+2025-12-14 01:32:09,697 - core.service - INFO - Processing XML content at 2025-12-14 01:32:09.697445
+2025-12-14 01:32:10,118 - core.service - INFO - Processing XML content at 2025-12-14 01:32:10.118360
+2025-12-14 01:32:10,478 - core.service - INFO - Processing XML content at 2025-12-14 01:32:10.478815
+2025-12-14 01:32:10,967 - core.service - INFO - Processing XML content at 2025-12-14 01:32:10.967234
+2025-12-14 01:32:11,352 - core.service - INFO - Processing XML content at 2025-12-14 01:32:11.352013
+2025-12-14 01:32:11,774 - core.service - INFO - Processing XML content at 2025-12-14 01:32:11.774060
+2025-12-14 01:32:12,128 - core.service - INFO - Processing XML content at 2025-12-14 01:32:12.128035
+2025-12-14 01:32:12,526 - core.service - INFO - Processing XML content at 2025-12-14 01:32:12.526682
+2025-12-14 01:32:12,958 - core.service - INFO - Processing XML content at 2025-12-14 01:32:12.957964
+2025-12-14 01:32:13,350 - core.service - INFO - Processing XML content at 2025-12-14 01:32:13.349983
+2025-12-14 01:32:13,737 - core.service - INFO - Processing XML content at 2025-12-14 01:32:13.736950
+2025-12-14 01:32:14,129 - core.service - INFO - Processing XML content at 2025-12-14 01:32:14.129722
+2025-12-14 01:32:14,527 - core.service - INFO - Processing XML content at 2025-12-14 01:32:14.527111
+2025-12-14 01:32:14,940 - core.service - INFO - Processing XML content at 2025-12-14 01:32:14.940941
+2025-12-14 01:32:15,307 - core.service - INFO - Processing XML content at 2025-12-14 01:32:15.307595
+2025-12-14 01:32:15,687 - core.service - INFO - Processing XML content at 2025-12-14 01:32:15.687055
+2025-12-14 01:32:16,075 - core.service - INFO - Processing XML content at 2025-12-14 01:32:16.075762
+2025-12-14 01:32:16,493 - core.service - INFO - Processing XML content at 2025-12-14 01:32:16.493049
+2025-12-14 01:32:16,908 - core.service - INFO - Processing XML content at 2025-12-14 01:32:16.908693
+2025-12-14 01:32:17,263 - core.service - INFO - Processing XML content at 2025-12-14 01:32:17.263302
+2025-12-14 01:32:17,634 - core.service - INFO - Processing XML content at 2025-12-14 01:32:17.634074
+2025-12-14 01:32:18,069 - core.service - INFO - Processing XML content at 2025-12-14 01:32:18.069783
+2025-12-14 01:32:18,427 - core.service - INFO - Processing XML content at 2025-12-14 01:32:18.427283
+2025-12-14 01:32:18,825 - core.service - INFO - Processing XML content at 2025-12-14 01:32:18.824986
+2025-12-14 01:32:19,169 - core.service - INFO - Processing XML content at 2025-12-14 01:32:19.169747
+2025-12-14 01:32:19,581 - core.service - INFO - Processing XML content at 2025-12-14 01:32:19.580992
+2025-12-14 01:32:20,004 - core.service - INFO - Processing XML content at 2025-12-14 01:32:20.004394
+2025-12-14 01:32:20,377 - core.service - INFO - Processing XML content at 2025-12-14 01:32:20.377058
+2025-12-14 01:32:20,728 - core.service - INFO - Processing XML content at 2025-12-14 01:32:20.728885
+2025-12-14 01:32:21,140 - core.service - INFO - Processing XML content at 2025-12-14 01:32:21.139943
+2025-12-14 01:32:21,458 - core.service - INFO - Processing XML content at 2025-12-14 01:32:21.458907
+2025-12-14 01:32:21,790 - core.service - INFO - Processing XML content at 2025-12-14 01:32:21.790571
+2025-12-14 01:32:22,123 - core.service - INFO - Processing XML content at 2025-12-14 01:32:22.123760
+2025-12-14 01:32:22,444 - core.service - INFO - Processing XML content at 2025-12-14 01:32:22.444078
+2025-12-14 01:32:22,764 - core.service - INFO - Processing XML content at 2025-12-14 01:32:22.764596
+2025-12-14 01:32:23,127 - core.service - INFO - Processing XML content at 2025-12-14 01:32:23.127799
+2025-12-14 01:32:23,452 - core.service - INFO - Processing XML content at 2025-12-14 01:32:23.452456
+2025-12-14 01:32:23,770 - core.service - INFO - Processing XML content at 2025-12-14 01:32:23.770728
+2025-12-14 01:32:24,079 - core.service - INFO - Processing XML content at 2025-12-14 01:32:24.078995
+2025-12-14 01:32:24,417 - core.service - INFO - Processing XML content at 2025-12-14 01:32:24.417024
+2025-12-14 01:32:24,728 - core.service - INFO - Processing XML content at 2025-12-14 01:32:24.728864
+2025-12-14 01:32:25,062 - core.service - INFO - Processing XML content at 2025-12-14 01:32:25.062917
+2025-12-14 01:32:25,368 - core.service - INFO - Processing XML content at 2025-12-14 01:32:25.368617
+2025-12-14 01:32:25,669 - core.service - INFO - Processing XML content at 2025-12-14 01:32:25.669334
+2025-12-14 01:32:25,843 - core.rmq_consumer - INFO - RMQ consumer stopped
+2025-12-14 01:34:00,893 - core.database - INFO - SQL Server connection closed
+2025-12-14 01:34:00,894 - core.database - INFO - MySQL pool closed
+2025-12-14 01:34:00,894 - core.service - INFO - Service cleanup complete
+2025-12-14 01:34:00,894 - api - INFO - API service stopped
+2025-12-14 01:34:00,899 - aio_pika.robust_connection - INFO - Connection to amqp://alpruser:******@localhost:5672// closed. Reconnecting after 5 seconds.
+2025-12-14 01:34:07,536 - core.service - INFO - Initializing Violation Detection Service...
+2025-12-14 01:34:07,622 - core.detector - INFO - YOLO model loaded from D:\VA_BQ\Yolo_v8\offence_detection_v2.pt
+2025-12-14 01:34:07,669 - core.database - INFO - Connected to SQL Server
+2025-12-14 01:34:07,672 - core.database - INFO - MySQL connection pool created
+2025-12-14 01:34:07,673 - core.service - INFO - Service initialized successfully
+2025-12-14 01:34:07,673 - api - INFO - API service started
+2025-12-16 15:05:00,532 - core.database - INFO - SQL Server connection closed
+2025-12-16 15:05:00,532 - core.database - INFO - MySQL pool closed
+2025-12-16 15:05:00,533 - core.service - INFO - Service cleanup complete
+2025-12-16 15:05:00,533 - api - INFO - API service stopped

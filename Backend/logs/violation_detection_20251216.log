@@ -1,0 +1,6 @@
+2025-12-16 15:05:15,217 - core.service - INFO - Initializing Violation Detection Service...
+2025-12-16 15:05:15,290 - core.detector - INFO - YOLO model loaded from D:\VA_BQ\Yolo_v8\offence_detection_v2.pt
+2025-12-16 15:05:15,392 - core.database - INFO - Connected to SQL Server
+2025-12-16 15:05:15,396 - core.database - INFO - MySQL connection pool created
+2025-12-16 15:05:15,396 - core.service - INFO - Service initialized successfully
+2025-12-16 15:05:15,396 - api - INFO - API service started
