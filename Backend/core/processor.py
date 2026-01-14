@@ -26,6 +26,8 @@ class ViolationProcessor:
             filename = f"{safe_plate}_{suffix}.jpg" if suffix else f"{safe_plate}.jpg"
             image_path = Path(config.IMAGE_OUTPUT_DIR) / filename
             
+            logger.info(f"Saving image to: {image_path}")
+            
             # Handle both YOLO result objects and PIL images
             if hasattr(image, 'save'):
                 image.save(image_path)
@@ -38,6 +40,7 @@ class ViolationProcessor:
             else:
                 raise ValueError("Unsupported image type")
             
+            logger.info(f"Image saved successfully: {filename}")
             return str(filename)
         
         loop = asyncio.get_running_loop()
@@ -127,14 +130,17 @@ class ViolationProcessor:
             vehicle_id = data['VehicleID']
             plate = data['Plate']
             HitId = data.get('HitID')
-            # Get vehicle attributes
+            # Get vehicle attributes (SSMS lookup)
             corner_point, v_type = await self.db_manager.get_vehicle_attributes(vehicle_id)
             
-            # Only process motorcycles
-            if corner_point is None or v_type not in ["Motorcycle", "-"]:
+            # Filter by vehicle type (only if lookup was successful)
+            if corner_point is not None and v_type not in ["Motorcycle", "-", None]:
                 result['message'] = f"Skipped: vehicle type '{v_type}'"
                 logger.debug(f"Skipping {plate}: type={v_type}, corners={corner_point}")
                 return result
+            
+            if corner_point is None:
+                logger.warning(f"Could not retrieve attributes for {plate} (SSMS unavailable or ID not found). Proceeding with detection anyway.")
             
             # Get context image
             context_image_b64 = data.get('ContextImage')
@@ -198,7 +204,7 @@ class ViolationProcessor:
             
         except Exception as e:
             result['message'] = f"Error: {str(e)}"
-            logger.error(f"Error processing {data.get('Plate', 'unknown')}: {e}")
+            logger.error(f"Error processing {data.get('Plate', 'unknown')}: {e}", exc_info=True)
             return result
     
     async def process_xml_folder(self, time_window_hours: float = 1.0) -> Dict:

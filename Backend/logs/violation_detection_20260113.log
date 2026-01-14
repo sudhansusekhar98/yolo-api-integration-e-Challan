@@ -1,0 +1,215 @@
+2026-01-13 12:41:05,865 - core.service - INFO - Initializing Violation Detection Service...
+2026-01-13 12:41:05,947 - core.detector - INFO - YOLO model loaded from D:\e-Challan\Sambalpur\yolo-v8-model_E_Challan-main\offence_detection_v2.pt
+2026-01-13 12:41:24,115 - core.database - ERROR - SQL Server connection failed: ('08001', '[08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]SQL Server does not exist or access denied. (17) (SQLDriverConnect); [08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]ConnectionOpen (Connect()). (53); [08001] [Microsoft][ODBC SQL Server Driver]Invalid connection string attribute (0)')
+2026-01-13 12:42:02,592 - core.service - INFO - Initializing Violation Detection Service...
+2026-01-13 12:42:02,636 - core.detector - INFO - YOLO model loaded from D:\e-Challan\Sambalpur\yolo-v8-model_E_Challan-main\offence_detection_v2.pt
+2026-01-13 12:42:18,824 - core.database - WARNING - SQL Server connection failed (SSMS attributes will be unavailable): ('08001', '[08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]SQL Server does not exist or access denied. (17) (SQLDriverConnect); [08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]ConnectionOpen (Connect()). (53); [08001] [Microsoft][ODBC SQL Server Driver]Invalid connection string attribute (0)')
+2026-01-13 12:42:18,829 - core.database - ERROR - MySQL connection failed: (1045, "Access denied for user 'root'@'localhost' (using password: NO)")
+2026-01-13 12:43:04,138 - core.service - INFO - Initializing Violation Detection Service...
+2026-01-13 12:43:04,248 - core.detector - INFO - YOLO model loaded from D:\e-Challan\Sambalpur\yolo-v8-model_E_Challan-main\offence_detection_v2.pt
+2026-01-13 12:43:20,452 - core.database - WARNING - SQL Server connection failed (SSMS attributes will be unavailable): ('08001', '[08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]SQL Server does not exist or access denied. (17) (SQLDriverConnect); [08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]ConnectionOpen (Connect()). (53); [08001] [Microsoft][ODBC SQL Server Driver]Invalid connection string attribute (0)')
+2026-01-13 12:43:20,456 - core.database - WARNING - MySQL connection failed: (1045, "Access denied for user 'root'@'localhost' (using password: NO)"). Violations will not be saved to DB.
+2026-01-13 12:43:20,456 - core.service - INFO - Service initialized successfully
+2026-01-13 12:43:20,456 - core.service - INFO - Started 4 background workers
+2026-01-13 12:43:20,457 - __main__ - INFO - API service started
+2026-01-13 12:43:20,457 - core.service - INFO - [Worker-0] Started
+2026-01-13 12:43:20,457 - core.service - INFO - [Worker-1] Started
+2026-01-13 12:43:20,458 - core.service - INFO - [Worker-2] Started
+2026-01-13 12:43:20,458 - core.service - INFO - [Worker-3] Started
+2026-01-13 12:43:34,612 - core.service - INFO - Starting cleanup...
+2026-01-13 12:43:34,613 - core.service - INFO - [Worker-0] Stopped
+2026-01-13 12:43:34,613 - core.service - INFO - [Worker-1] Stopped
+2026-01-13 12:43:34,613 - core.service - INFO - [Worker-2] Stopped
+2026-01-13 12:43:34,613 - core.service - INFO - [Worker-3] Stopped
+2026-01-13 12:43:34,614 - core.service - INFO - All workers stopped
+2026-01-13 12:43:34,614 - core.service - INFO - Service cleanup complete
+2026-01-13 12:43:34,614 - __main__ - INFO - API service stopped
+2026-01-13 12:43:43,122 - core.service - INFO - Initializing Violation Detection Service...
+2026-01-13 12:43:43,162 - core.detector - INFO - YOLO model loaded from D:\e-Challan\Sambalpur\yolo-v8-model_E_Challan-main\offence_detection_v2.pt
+2026-01-13 12:43:59,579 - core.database - WARNING - SQL Server connection failed (SSMS attributes will be unavailable): ('08001', '[08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]SQL Server does not exist or access denied. (17) (SQLDriverConnect); [08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]ConnectionOpen (Connect()). (53); [08001] [Microsoft][ODBC SQL Server Driver]Invalid connection string attribute (0)')
+2026-01-13 12:43:59,581 - core.database - WARNING - MySQL connection failed: (1045, "Access denied for user 'root'@'localhost' (using password: NO)"). Violations will not be saved to DB.
+2026-01-13 12:43:59,581 - core.service - INFO - Service initialized successfully
+2026-01-13 12:43:59,582 - core.service - INFO - Started 4 background workers
+2026-01-13 12:43:59,582 - __main__ - INFO - API service started
+2026-01-13 12:43:59,582 - core.service - INFO - [Worker-0] Started
+2026-01-13 12:43:59,582 - core.service - INFO - [Worker-1] Started
+2026-01-13 12:43:59,582 - core.service - INFO - [Worker-2] Started
+2026-01-13 12:43:59,582 - core.service - INFO - [Worker-3] Started
+2026-01-13 12:43:59,583 - core.service - INFO - [Worker-1] Stopped
+2026-01-13 12:43:59,584 - core.service - INFO - [Worker-2] Stopped
+2026-01-13 12:43:59,584 - core.service - INFO - Starting cleanup...
+2026-01-13 12:43:59,584 - core.service - INFO - [Worker-0] Stopped
+2026-01-13 12:43:59,584 - core.service - INFO - [Worker-3] Stopped
+2026-01-13 12:43:59,584 - core.service - INFO - All workers stopped
+2026-01-13 12:43:59,585 - core.service - INFO - Service cleanup complete
+2026-01-13 12:43:59,585 - __main__ - INFO - API service stopped
+2026-01-13 13:28:40,363 - core.service - INFO - Initializing Violation Detection Service...
+2026-01-13 13:28:40,435 - core.detector - INFO - YOLO model loaded from D:\e-Challan\Sambalpur\yolo-v8-model_E_Challan-main\offence_detection_v2.pt
+2026-01-13 13:28:56,210 - core.database - WARNING - SQL Server connection failed (SSMS attributes will be unavailable): ('08001', '[08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]SQL Server does not exist or access denied. (17) (SQLDriverConnect); [08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]ConnectionOpen (Connect()). (53); [08001] [Microsoft][ODBC SQL Server Driver]Invalid connection string attribute (0)')
+2026-01-13 13:28:56,212 - core.database - INFO - MySQL connection pool created
+2026-01-13 13:28:56,213 - core.service - INFO - Service initialized successfully
+2026-01-13 13:28:56,213 - core.service - INFO - Started 4 background workers
+2026-01-13 13:28:56,213 - __main__ - INFO - API service started
+2026-01-13 13:28:56,213 - core.service - INFO - [Worker-0] Started
+2026-01-13 13:28:56,213 - core.service - INFO - [Worker-1] Started
+2026-01-13 13:28:56,213 - core.service - INFO - [Worker-2] Started
+2026-01-13 13:28:56,213 - core.service - INFO - [Worker-3] Started
+2026-01-13 13:29:32,605 - core.service - INFO - Starting cleanup...
+2026-01-13 13:29:32,606 - core.service - INFO - [Worker-0] Stopped
+2026-01-13 13:29:32,606 - core.service - INFO - [Worker-1] Stopped
+2026-01-13 13:29:32,606 - core.service - INFO - [Worker-2] Stopped
+2026-01-13 13:29:32,606 - core.service - INFO - [Worker-3] Stopped
+2026-01-13 13:29:32,606 - core.service - INFO - All workers stopped
+2026-01-13 13:29:32,607 - core.database - INFO - MySQL pool closed
+2026-01-13 13:29:32,607 - core.service - INFO - Service cleanup complete
+2026-01-13 13:29:32,608 - __main__ - INFO - API service stopped
+2026-01-13 13:29:41,802 - core.service - INFO - Initializing Violation Detection Service...
+2026-01-13 13:29:41,846 - core.detector - INFO - YOLO model loaded from D:\e-Challan\Sambalpur\yolo-v8-model_E_Challan-main\offence_detection_v2.pt
+2026-01-13 13:29:57,582 - core.database - WARNING - SQL Server connection failed (SSMS attributes will be unavailable): ('08001', '[08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]SQL Server does not exist or access denied. (17) (SQLDriverConnect); [08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]ConnectionOpen (Connect()). (53); [08001] [Microsoft][ODBC SQL Server Driver]Invalid connection string attribute (0)')
+2026-01-13 13:29:57,585 - core.database - INFO - MySQL connection pool created
+2026-01-13 13:29:57,585 - core.service - INFO - Service initialized successfully
+2026-01-13 13:29:57,585 - core.service - INFO - Started 4 background workers
+2026-01-13 13:29:57,585 - __main__ - INFO - API service started
+2026-01-13 13:29:57,585 - core.service - INFO - [Worker-0] Started
+2026-01-13 13:29:57,586 - core.service - INFO - [Worker-1] Started
+2026-01-13 13:29:57,586 - core.service - INFO - [Worker-2] Started
+2026-01-13 13:29:57,586 - core.service - INFO - [Worker-3] Started
+2026-01-13 13:36:17,221 - core.service - INFO - Starting cleanup...
+2026-01-13 13:36:17,222 - core.service - INFO - [Worker-0] Stopped
+2026-01-13 13:36:17,222 - core.service - INFO - [Worker-1] Stopped
+2026-01-13 13:36:17,222 - core.service - INFO - [Worker-2] Stopped
+2026-01-13 13:36:17,222 - core.service - INFO - [Worker-3] Stopped
+2026-01-13 13:36:17,222 - core.service - INFO - All workers stopped
+2026-01-13 13:36:17,223 - core.database - INFO - MySQL pool closed
+2026-01-13 13:36:17,223 - core.service - INFO - Service cleanup complete
+2026-01-13 13:36:17,223 - __main__ - INFO - API service stopped
+2026-01-13 13:36:23,809 - core.service - INFO - Initializing Violation Detection Service...
+2026-01-13 13:36:23,844 - core.detector - INFO - YOLO model loaded from D:\e-Challan\Sambalpur\yolo-v8-model_E_Challan-main\offence_detection_v2.pt
+2026-01-13 13:36:39,565 - core.database - WARNING - SQL Server connection failed (SSMS attributes will be unavailable): ('08001', '[08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]SQL Server does not exist or access denied. (17) (SQLDriverConnect); [08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]ConnectionOpen (Connect()). (53); [08001] [Microsoft][ODBC SQL Server Driver]Invalid connection string attribute (0)')
+2026-01-13 13:36:39,567 - core.database - INFO - MySQL connection pool created
+2026-01-13 13:36:39,567 - core.service - INFO - Service initialized successfully
+2026-01-13 13:36:39,567 - core.service - INFO - Started 4 background workers
+2026-01-13 13:36:39,568 - __main__ - INFO - API service started
+2026-01-13 13:36:39,568 - core.service - INFO - [Worker-0] Started
+2026-01-13 13:36:39,568 - core.service - INFO - [Worker-1] Started
+2026-01-13 13:36:39,568 - core.service - INFO - [Worker-2] Started
+2026-01-13 13:36:39,568 - core.service - INFO - [Worker-3] Started
+2026-01-13 13:36:51,377 - core.database - ERROR - Failed to get vehicle attributes: 'NoneType' object has no attribute 'cursor'
+2026-01-13 13:36:51,378 - core.processor - WARNING - Could not retrieve attributes for OD15N5647 (SSMS unavailable or ID not found). Proceeding with detection anyway.
+2026-01-13 13:52:29,193 - core.database - ERROR - Failed to get vehicle attributes: 'NoneType' object has no attribute 'cursor'
+2026-01-13 13:52:29,194 - core.processor - WARNING - Could not retrieve attributes for OD15N5647 (SSMS unavailable or ID not found). Proceeding with detection anyway.
+2026-01-13 14:08:04,056 - core.service - INFO - Starting cleanup...
+2026-01-13 14:08:04,057 - core.service - INFO - [Worker-2] Stopped
+2026-01-13 14:08:04,057 - core.service - INFO - [Worker-3] Stopped
+2026-01-13 14:08:04,057 - core.service - INFO - [Worker-0] Stopped
+2026-01-13 14:08:04,058 - core.service - INFO - [Worker-1] Stopped
+2026-01-13 14:08:04,058 - core.service - INFO - All workers stopped
+2026-01-13 14:08:04,066 - core.database - INFO - MySQL pool closed
+2026-01-13 14:08:04,067 - core.service - INFO - Service cleanup complete
+2026-01-13 14:08:04,067 - __main__ - INFO - API service stopped
+2026-01-13 14:10:10,285 - core.service - INFO - Initializing Violation Detection Service...
+2026-01-13 14:10:10,365 - core.detector - INFO - YOLO model loaded from D:\e-Challan\Sambalpur\yolo-v8-model_E_Challan-main\offence_detection_v2.pt
+2026-01-13 14:10:26,141 - core.database - WARNING - SQL Server connection failed (SSMS attributes will be unavailable): ('08001', '[08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]SQL Server does not exist or access denied. (17) (SQLDriverConnect); [08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]ConnectionOpen (Connect()). (53); [08001] [Microsoft][ODBC SQL Server Driver]Invalid connection string attribute (0)')
+2026-01-13 14:10:26,144 - core.database - INFO - MySQL connection pool created
+2026-01-13 14:10:26,144 - core.service - INFO - Service initialized successfully
+2026-01-13 14:10:26,144 - core.service - INFO - Started 4 background workers
+2026-01-13 14:10:26,144 - __main__ - INFO - API service started
+2026-01-13 14:10:26,144 - core.service - INFO - [Worker-0] Started
+2026-01-13 14:10:26,145 - core.service - INFO - [Worker-1] Started
+2026-01-13 14:10:26,145 - core.service - INFO - [Worker-2] Started
+2026-01-13 14:10:26,145 - core.service - INFO - [Worker-3] Started
+2026-01-13 14:11:00,966 - core.database - ERROR - Failed to get vehicle attributes: 'NoneType' object has no attribute 'cursor'
+2026-01-13 14:11:00,967 - core.processor - WARNING - Could not retrieve attributes for OR23D1213 (SSMS unavailable or ID not found). Proceeding with detection anyway.
+2026-01-13 14:11:01,270 - core.processor - INFO - Saving image to: C:\xampp\htdocs\Odisha-police-sambalpur\backend\web\offence-images\OR23D1213_context.jpg
+2026-01-13 14:11:01,311 - core.processor - INFO - Image saved successfully: OR23D1213_context.jpg
+2026-01-13 14:11:01,312 - core.processor - INFO - Saving image to: C:\xampp\htdocs\Odisha-police-sambalpur\backend\web\offence-images\OR23D1213_plate.jpg
+2026-01-13 14:11:01,318 - core.processor - INFO - Image saved successfully: OR23D1213_plate.jpg
+2026-01-13 14:11:01,372 - core.database - INFO - Violation inserted for OR23D1213
+2026-01-13 14:11:01,373 - core.processor - INFO - Violation recorded: OR23D1213 - without Helmet - HitID None
+2026-01-13 14:11:01,374 - core.service - INFO - [Worker-0] Processed: OR23D1213
+2026-01-13 14:11:06,509 - core.database - ERROR - Failed to get vehicle attributes: 'NoneType' object has no attribute 'cursor'
+2026-01-13 14:11:06,509 - core.processor - WARNING - Could not retrieve attributes for OR23D1213 (SSMS unavailable or ID not found). Proceeding with detection anyway.
+2026-01-13 14:11:06,636 - core.processor - INFO - Saving image to: C:\xampp\htdocs\Odisha-police-sambalpur\backend\web\offence-images\OR23D1213_context.jpg
+2026-01-13 14:11:06,651 - core.processor - INFO - Image saved successfully: OR23D1213_context.jpg
+2026-01-13 14:11:06,652 - core.processor - INFO - Saving image to: C:\xampp\htdocs\Odisha-police-sambalpur\backend\web\offence-images\OR23D1213_plate.jpg
+2026-01-13 14:11:06,653 - core.processor - INFO - Image saved successfully: OR23D1213_plate.jpg
+2026-01-13 14:11:06,659 - core.database - INFO - Violation updated for OR23D1213
+2026-01-13 14:11:06,659 - core.processor - INFO - Violation recorded: OR23D1213 - without Helmet - HitID None
+2026-01-13 14:11:06,661 - core.service - INFO - [Worker-1] Processed: OR23D1213
+2026-01-13 18:18:44,012 - core.service - INFO - Initializing Violation Detection Service...
+2026-01-13 18:18:44,109 - core.detector - INFO - YOLO model loaded from D:\e-Challan\Sambalpur\yolo-v8-model_E_Challan-main\offence_detection_v2.pt
+2026-01-13 18:19:00,026 - core.database - WARNING - SQL Server connection failed (SSMS attributes will be unavailable): ('08001', '[08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]SQL Server does not exist or access denied. (17) (SQLDriverConnect); [08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]ConnectionOpen (Connect()). (53); [08001] [Microsoft][ODBC SQL Server Driver]Invalid connection string attribute (0)')
+2026-01-13 18:19:04,130 - core.database - WARNING - MySQL connection failed: (2003, "Can't connect to MySQL server on 'localhost'"). Violations will not be saved to DB.
+2026-01-13 18:19:04,130 - core.service - INFO - Service initialized successfully
+2026-01-13 18:19:04,131 - core.service - INFO - Started 4 background workers
+2026-01-13 18:19:04,131 - __main__ - INFO - API service started
+2026-01-13 18:19:04,131 - core.service - INFO - [Worker-0] Started
+2026-01-13 18:19:04,131 - core.service - INFO - [Worker-1] Started
+2026-01-13 18:19:04,132 - core.service - INFO - [Worker-2] Started
+2026-01-13 18:19:04,132 - core.service - INFO - [Worker-3] Started
+2026-01-13 18:23:07,965 - core.database - ERROR - Failed to get vehicle attributes: 'NoneType' object has no attribute 'cursor'
+2026-01-13 18:23:07,966 - core.processor - WARNING - Could not retrieve attributes for OD15Y9729 (SSMS unavailable or ID not found). Proceeding with detection anyway.
+2026-01-13 18:23:08,869 - core.processor - INFO - Saving image to: C:\xampp\htdocs\Odisha-police-sambalpur\backend\web\offence-images\OD15Y9729_context.jpg
+2026-01-13 18:23:08,915 - core.processor - INFO - Image saved successfully: OD15Y9729_context.jpg
+2026-01-13 18:23:08,916 - core.processor - INFO - Saving image to: C:\xampp\htdocs\Odisha-police-sambalpur\backend\web\offence-images\OD15Y9729_plate.jpg
+2026-01-13 18:23:08,929 - core.processor - INFO - Image saved successfully: OD15Y9729_plate.jpg
+2026-01-13 18:23:08,931 - core.processor - ERROR - Error processing OD15Y9729: MySQL pool not initialized
+Traceback (most recent call last):
+  File "D:\e-Challan\Sambalpur\yolo-v8-model_E_Challan-main\Backend\core\processor.py", line 189, in process_single_vehicle
+    await self.db_manager.save_violation(
+    ...<2 lines>...
+    )
+  File "D:\e-Challan\Sambalpur\yolo-v8-model_E_Challan-main\Backend\core\database.py", line 90, in save_violation
+    raise RuntimeError("MySQL pool not initialized")
+RuntimeError: MySQL pool not initialized
+2026-01-13 18:35:13,236 - core.service - INFO - Initializing Violation Detection Service...
+2026-01-13 18:35:13,603 - core.detector - INFO - YOLO model loaded from D:\e-Challan\Sambalpur\yolo-v8-model_E_Challan-main\offence_detection_v2.pt
+2026-01-13 18:35:29,259 - core.database - WARNING - SQL Server connection failed (SSMS attributes will be unavailable): ('08001', '[08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]SQL Server does not exist or access denied. (17) (SQLDriverConnect); [08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]ConnectionOpen (Connect()). (53); [08001] [Microsoft][ODBC SQL Server Driver]Invalid connection string attribute (0)')
+2026-01-13 18:35:29,316 - core.database - WARNING - MySQL connection failed: 'cryptography' package is required for sha256_password or caching_sha2_password auth methods. Violations will not be saved to DB.
+2026-01-13 18:35:29,317 - core.service - INFO - Service initialized successfully
+2026-01-13 18:35:29,317 - core.service - INFO - Started 4 background workers
+2026-01-13 18:35:29,318 - __main__ - INFO - API service started
+2026-01-13 18:35:29,318 - core.service - INFO - [Worker-0] Started
+2026-01-13 18:35:29,318 - core.service - INFO - [Worker-1] Started
+2026-01-13 18:35:29,319 - core.service - INFO - [Worker-2] Started
+2026-01-13 18:35:29,319 - core.service - INFO - [Worker-3] Started
+2026-01-13 18:41:09,205 - core.database - ERROR - Failed to get vehicle attributes: 'NoneType' object has no attribute 'cursor'
+2026-01-13 18:41:09,207 - core.processor - WARNING - Could not retrieve attributes for OD15N5647 (SSMS unavailable or ID not found). Proceeding with detection anyway.
+2026-01-13 18:42:21,235 - core.database - ERROR - Failed to get vehicle attributes: 'NoneType' object has no attribute 'cursor'
+2026-01-13 18:42:21,236 - core.processor - WARNING - Could not retrieve attributes for OR23D1213 (SSMS unavailable or ID not found). Proceeding with detection anyway.
+2026-01-13 18:42:21,363 - core.processor - INFO - Saving image to: C:\xampp\htdocs\Odisha-police-sambalpur\backend\web\offence-images\OR23D1213_context.jpg
+2026-01-13 18:42:21,436 - core.processor - INFO - Image saved successfully: OR23D1213_context.jpg
+2026-01-13 18:42:21,439 - core.processor - INFO - Saving image to: C:\xampp\htdocs\Odisha-police-sambalpur\backend\web\offence-images\OR23D1213_plate.jpg
+2026-01-13 18:42:21,444 - core.processor - INFO - Image saved successfully: OR23D1213_plate.jpg
+2026-01-13 18:42:21,445 - core.processor - ERROR - Error processing OR23D1213: MySQL pool not initialized
+Traceback (most recent call last):
+  File "D:\e-Challan\Sambalpur\yolo-v8-model_E_Challan-main\Backend\core\processor.py", line 189, in process_single_vehicle
+    await self.db_manager.save_violation(
+    ...<2 lines>...
+    )
+  File "D:\e-Challan\Sambalpur\yolo-v8-model_E_Challan-main\Backend\core\database.py", line 90, in save_violation
+    raise RuntimeError("MySQL pool not initialized")
+RuntimeError: MySQL pool not initialized
+2026-01-13 18:45:56,586 - core.service - INFO - Starting cleanup...
+2026-01-13 18:45:56,591 - core.service - INFO - [Worker-2] Stopped
+2026-01-13 18:45:56,596 - core.service - INFO - [Worker-3] Stopped
+2026-01-13 18:45:56,600 - core.service - INFO - [Worker-0] Stopped
+2026-01-13 18:45:56,605 - core.service - INFO - [Worker-1] Stopped
+2026-01-13 18:45:56,610 - core.service - INFO - All workers stopped
+2026-01-13 18:45:56,644 - core.service - INFO - Service cleanup complete
+2026-01-13 18:45:56,649 - __main__ - INFO - API service stopped
+2026-01-13 18:54:39,630 - core.service - INFO - Initializing Violation Detection Service...
+2026-01-13 18:54:40,110 - core.detector - INFO - YOLO model loaded from D:\e-Challan\Sambalpur\yolo-v8-model_E_Challan-main\offence_detection_v2.pt
+2026-01-13 18:54:56,761 - core.database - WARNING - SQL Server connection failed (SSMS attributes will be unavailable): ('08001', '[08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]SQL Server does not exist or access denied. (17) (SQLDriverConnect); [08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]ConnectionOpen (Connect()). (53); [08001] [Microsoft][ODBC SQL Server Driver]Invalid connection string attribute (0)')
+2026-01-13 18:59:07,065 - core.service - INFO - Initializing Violation Detection Service...
+2026-01-13 18:59:07,091 - core.detector - INFO - YOLO model loaded from D:\e-Challan\Sambalpur\yolo-v8-model_E_Challan-main\offence_detection_v2.pt
+2026-01-13 18:59:22,408 - core.database - WARNING - SQL Server connection failed (SSMS attributes will be unavailable): ('08001', '[08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]SQL Server does not exist or access denied. (17) (SQLDriverConnect); [08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]ConnectionOpen (Connect()). (53); [08001] [Microsoft][ODBC SQL Server Driver]Invalid connection string attribute (0)')
+2026-01-13 19:00:51,196 - core.service - INFO - Initializing Violation Detection Service...
+2026-01-13 19:00:51,231 - core.detector - INFO - YOLO model loaded from D:\e-Challan\Sambalpur\yolo-v8-model_E_Challan-main\offence_detection_v2.pt
+2026-01-13 19:01:06,563 - core.database - WARNING - SQL Server connection failed (SSMS attributes will be unavailable): ('08001', '[08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]SQL Server does not exist or access denied. (17) (SQLDriverConnect); [08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]ConnectionOpen (Connect()). (53); [08001] [Microsoft][ODBC SQL Server Driver]Invalid connection string attribute (0)')
+2026-01-13 19:08:17,761 - core.service - INFO - Initializing Violation Detection Service...
+2026-01-13 19:08:17,817 - core.detector - INFO - YOLO model loaded from D:\e-Challan\Sambalpur\yolo-v8-model_E_Challan-main\offence_detection_v2.pt
+2026-01-13 19:08:34,163 - core.database - WARNING - SQL Server connection failed (SSMS attributes will be unavailable): ('08001', '[08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]SQL Server does not exist or access denied. (17) (SQLDriverConnect); [08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]ConnectionOpen (Connect()). (53); [08001] [Microsoft][ODBC SQL Server Driver]Invalid connection string attribute (0)')
+2026-01-13 19:11:51,531 - core.service - INFO - Initializing Violation Detection Service...
+2026-01-13 19:11:51,586 - core.detector - INFO - YOLO model loaded from D:\e-Challan\Sambalpur\yolo-v8-model_E_Challan-main\offence_detection_v2.pt
+2026-01-13 19:12:07,895 - core.database - WARNING - SQL Server connection failed (SSMS attributes will be unavailable): ('08001', '[08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]SQL Server does not exist or access denied. (17) (SQLDriverConnect); [08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]ConnectionOpen (Connect()). (53); [08001] [Microsoft][ODBC SQL Server Driver]Invalid connection string attribute (0)')

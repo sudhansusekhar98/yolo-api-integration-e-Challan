@@ -1,0 +1,44 @@
+2026-01-14 10:37:39,892 - core.service - INFO - Initializing Violation Detection Service...
+2026-01-14 10:37:40,089 - core.detector - INFO - YOLO model loaded from D:\e-Challan\Sambalpur\yolo-v8-model_E_Challan-main\offence_detection_v2.pt
+2026-01-14 10:37:55,523 - core.database - WARNING - SQL Server connection failed (SSMS attributes will be unavailable): ('08001', '[08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]SQL Server does not exist or access denied. (17) (SQLDriverConnect); [08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]ConnectionOpen (Connect()). (53); [08001] [Microsoft][ODBC SQL Server Driver]Invalid connection string attribute (0)')
+2026-01-14 10:44:02,166 - core.service - INFO - Initializing Violation Detection Service...
+2026-01-14 10:44:02,287 - core.detector - INFO - YOLO model loaded from D:\e-Challan\Sambalpur\yolo-v8-model_E_Challan-main\offence_detection_v2.pt
+2026-01-14 10:44:18,724 - core.database - WARNING - SQL Server connection failed (SSMS attributes will be unavailable): ('08001', '[08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]SQL Server does not exist or access denied. (17) (SQLDriverConnect); [08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]ConnectionOpen (Connect()). (53); [08001] [Microsoft][ODBC SQL Server Driver]Invalid connection string attribute (0)')
+2026-01-14 10:44:22,826 - core.database - WARNING - MySQL connection failed: (2003, "Can't connect to MySQL server on 'localhost'"). Violations will not be saved to DB.
+2026-01-14 10:44:22,827 - core.service - INFO - Service initialized successfully
+2026-01-14 10:44:22,827 - core.service - INFO - Started 4 background workers
+2026-01-14 10:44:22,827 - __main__ - INFO - API service started
+2026-01-14 10:44:22,827 - core.service - INFO - [Worker-0] Started
+2026-01-14 10:44:22,827 - core.service - INFO - [Worker-1] Started
+2026-01-14 10:44:22,827 - core.service - INFO - [Worker-2] Started
+2026-01-14 10:44:22,828 - core.service - INFO - [Worker-3] Started
+2026-01-14 11:26:21,210 - core.service - INFO - Starting cleanup...
+2026-01-14 11:26:21,212 - core.service - INFO - [Worker-0] Stopped
+2026-01-14 11:26:21,212 - core.service - INFO - [Worker-1] Stopped
+2026-01-14 11:26:21,212 - core.service - INFO - [Worker-2] Stopped
+2026-01-14 11:26:21,212 - core.service - INFO - [Worker-3] Stopped
+2026-01-14 11:26:21,213 - core.service - INFO - All workers stopped
+2026-01-14 11:26:21,219 - core.service - INFO - Service cleanup complete
+2026-01-14 11:26:21,219 - __main__ - INFO - API service stopped
+2026-01-14 11:26:36,525 - core.service - INFO - Initializing Violation Detection Service...
+2026-01-14 11:26:36,613 - core.detector - INFO - YOLO model loaded from D:\e-Challan\Sambalpur\yolo-v8-model_E_Challan-main\offence_detection_v2.pt
+2026-01-14 11:26:52,970 - core.database - WARNING - SQL Server connection failed (SSMS attributes will be unavailable): ('08001', '[08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]SQL Server does not exist or access denied. (17) (SQLDriverConnect); [08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]ConnectionOpen (Connect()). (53); [08001] [Microsoft][ODBC SQL Server Driver]Invalid connection string attribute (0)')
+2026-01-14 11:26:52,975 - core.database - INFO - MySQL connection pool created
+2026-01-14 11:26:52,975 - core.service - INFO - Service initialized successfully
+2026-01-14 11:26:52,976 - core.service - INFO - Started 4 background workers
+2026-01-14 11:26:52,976 - __main__ - INFO - API service started
+2026-01-14 11:26:52,977 - core.service - INFO - [Worker-0] Started
+2026-01-14 11:26:52,977 - core.service - INFO - [Worker-1] Started
+2026-01-14 11:26:52,977 - core.service - INFO - [Worker-2] Started
+2026-01-14 11:26:52,977 - core.service - INFO - [Worker-3] Started
+2026-01-14 11:27:36,277 - core.database - ERROR - Failed to get vehicle attributes: 'NoneType' object has no attribute 'cursor'
+2026-01-14 11:27:36,277 - core.processor - WARNING - Could not retrieve attributes for OD15D8276 (SSMS unavailable or ID not found). Proceeding with detection anyway.
+2026-01-14 11:30:17,334 - core.service - INFO - Starting cleanup...
+2026-01-14 11:30:17,335 - core.service - INFO - [Worker-1] Stopped
+2026-01-14 11:30:17,335 - core.service - INFO - [Worker-2] Stopped
+2026-01-14 11:30:17,335 - core.service - INFO - [Worker-3] Stopped
+2026-01-14 11:30:17,335 - core.service - INFO - [Worker-0] Stopped
+2026-01-14 11:30:17,336 - core.service - INFO - All workers stopped
+2026-01-14 11:30:17,338 - core.database - INFO - MySQL pool closed
+2026-01-14 11:30:17,338 - core.service - INFO - Service cleanup complete
+2026-01-14 11:30:17,338 - __main__ - INFO - API service stopped

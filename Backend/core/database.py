@@ -16,7 +16,7 @@ class DatabaseManager:
         self.mysql_pool = None
     
     async def connect_ssms(self):
-        """Establish connection to SQL Server."""
+        """Establish connection to SQL Server (Optional for testing)."""
         try:
             dsn = (
                 f'DRIVER={{SQL Server}};'
@@ -28,11 +28,12 @@ class DatabaseManager:
             logger.info("Connected to SQL Server")
             return self.ssms_conn
         except Exception as e:
-            logger.error(f"SQL Server connection failed: {e}")
-            raise
+            logger.warning(f"SQL Server connection failed (SSMS attributes will be unavailable): {e}")
+            self.ssms_conn = None
+            return None
     
     async def create_mysql_pool(self):
-        """Create MySQL connection pool."""
+        """Create MySQL connection pool (Optional for testing)."""
         try:
             self.mysql_pool = await aiomysql.create_pool(
                 host=config.MYSQL_HOST,
@@ -42,18 +43,23 @@ class DatabaseManager:
                 db=config.MYSQL_DATABASE,
                 minsize=1,
                 maxsize=10,
-                autocommit=True
+                autocommit=True,
+                auth_plugin='mysql_native_password'
             )
             logger.info("MySQL connection pool created")
         except Exception as e:
-            logger.error(f"MySQL connection failed: {e}")
-            raise
+            logger.warning(f"MySQL connection failed: {e}. Violations will not be saved to DB.")
+            self.mysql_pool = None
+            return None
     
     async def get_vehicle_attributes(self, vehicle_id: str) -> Tuple[Optional[str], Optional[str]]:
         """Retrieve plate corners and vehicle type from SQL Server."""
         query = "SELECT Attributes FROM dbo.Reads WHERE ReadId = ?;"
         plate_corners_pattern = r'<Attribute name="Plate Corners in LPR Image">(.*?)</Attribute>'
         vehicle_type_pattern = r'<Attribute name="Vehicle Type">([^<]+)</Attribute>'
+        
+        if self.ssms_conn is None:
+            return None, None
 
         try:
             async with self.ssms_conn.cursor() as cursor:

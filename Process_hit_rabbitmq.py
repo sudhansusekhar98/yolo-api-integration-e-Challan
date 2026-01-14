@@ -35,7 +35,7 @@ RABBIT_QUEUE = "genetec-alpr-events"
 MYSQL_HOST = "localhost"
 MYSQL_PORT = 3306
 MYSQL_USER = "root"
-MYSQL_PASS = ""
+MYSQL_PASS = "root"
 MYSQL_DB = "echallan_db"
 
 YOLO_MODEL_PATH = r"D:\VA_BQ\Yolo_v8\offence_detection_v2.pt"

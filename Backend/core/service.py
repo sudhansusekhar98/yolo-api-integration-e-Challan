@@ -1,4 +1,5 @@
 from datetime import datetime
+import asyncio
 import logging
 from typing import Dict, Optional
 from pathlib import Path
@@ -6,7 +7,12 @@ from config import config
 from core.detector import ViolationDetector
 from core.processor import ViolationProcessor
 from core.database import DatabaseManager
+
 logger = logging.getLogger(__name__)
+
+# Queue configuration
+QUEUE_MAX_SIZE = 1000  # Maximum items in internal buffer
+WORKER_COUNT = 4       # Number of background workers
 
 def setup_logging(verbose: bool = False):
     """Setup logging configuration."""
@@ -28,6 +34,10 @@ class ViolationDetectionService:
         self.db_manager: Optional[DatabaseManager] = None
         self.processor: Optional[ViolationProcessor] = None
         self.initialized = False
+        # Internal queue for high-throughput processing
+        self.queue: Optional[asyncio.Queue] = None
+        self.worker_tasks: list = []
+        self.stats = {"queued": 0, "processed": 0, "errors": 0}
     
     async def initialize(self):
         """Initialize all components."""
@@ -53,7 +63,98 @@ class ViolationDetectionService:
         
         self.initialized = True
         logger.info("Service initialized successfully")
+        
+        # Start background workers for queue processing
+        await self.start_workers()
     
+    async def start_workers(self):
+        """Start background workers to process the queue."""
+        if self.queue is None:
+            self.queue = asyncio.Queue(maxsize=QUEUE_MAX_SIZE)
+        
+        for i in range(WORKER_COUNT):
+            task = asyncio.create_task(self._worker(i))
+            self.worker_tasks.append(task)
+        
+        logger.info(f"Started {WORKER_COUNT} background workers")
+    
+    async def _worker(self, worker_id: int):
+        """Background worker that processes items from the queue."""
+        logger.info(f"[Worker-{worker_id}] Started")
+        
+        while True:
+            try:
+                xml_content = await self.queue.get()
+                
+                if xml_content is None:  # Shutdown signal
+                    self.queue.task_done()
+                    break
+                
+                try:
+                    # Parse and process
+                    data = await self.processor.parse_xml_content(xml_content)
+                    if data:
+                        result = await self.processor.process_single_vehicle(data)
+                        if result.get('success'):
+                            self.stats["processed"] += 1
+                            logger.info(f"[Worker-{worker_id}] Processed: {result.get('plate')}")
+                        else:
+                            logger.debug(f"[Worker-{worker_id}] No violation: {result.get('message')}")
+                    else:
+                        self.stats["errors"] += 1
+                        logger.warning(f"[Worker-{worker_id}] Failed to parse XML")
+                except Exception as e:
+                    self.stats["errors"] += 1
+                    logger.error(f"[Worker-{worker_id}] Error: {e}")
+                finally:
+                    self.queue.task_done()
+                    
+            except asyncio.CancelledError:
+                break
+            except Exception as e:
+                logger.error(f"[Worker-{worker_id}] Unexpected error: {e}")
+        
+        logger.info(f"[Worker-{worker_id}] Stopped")
+    
+    async def enqueue_xml_content(self, xml_content: str) -> Dict:
+        """
+        Add XML content to the processing queue (non-blocking).
+        Returns immediately with queue status.
+        """
+        if not self.initialized:
+            await self.initialize()
+        
+        try:
+            # Put with timeout to avoid blocking forever if queue is full
+            await asyncio.wait_for(
+                self.queue.put(xml_content),
+                timeout=5.0
+            )
+            self.stats["queued"] += 1
+            
+            return {
+                "status": "queued",
+                "queue_size": self.queue.qsize(),
+                "stats": self.stats.copy(),
+                "timestamp": datetime.now().isoformat()
+            }
+        except asyncio.TimeoutError:
+            return {
+                "status": "queue_full",
+                "message": "Queue is full, try again later",
+                "queue_size": self.queue.qsize(),
+                "timestamp": datetime.now().isoformat()
+            }
+    
+    def get_queue_stats(self) -> Dict:
+        """Get current queue statistics."""
+        return {
+            "queue_size": self.queue.qsize() if self.queue else 0,
+            "stats": self.stats.copy(),
+            "workers": len(self.worker_tasks),
+            "initialized": self.initialized
+        }
+
     async def process_xml_content(self, xml_content: str) -> Dict:
         """Process XML content directly."""
         if not self.initialized:
@@ -112,6 +213,19 @@ class ViolationDetectionService:
     
     async def cleanup(self):
         """Cleanup all resources."""
+        logger.info("Starting cleanup...")
+        
+        # Stop background workers
+        if self.queue and self.worker_tasks:
+            # Send shutdown signal to all workers
+            for _ in self.worker_tasks:
+                await self.queue.put(None)
+            
+            # Wait for all workers to finish
+            await asyncio.gather(*self.worker_tasks, return_exceptions=True)
+            self.worker_tasks = []
+            logger.info("All workers stopped")
+        
         if self.detector:
             await self.detector.close()
         if self.db_manager:
@@ -119,3 +233,4 @@ class ViolationDetectionService:
         
         self.initialized = False
         logger.info("Service cleanup complete")
+

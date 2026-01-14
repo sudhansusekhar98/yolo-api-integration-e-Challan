@@ -8,10 +8,10 @@ load_dotenv()
 
 class Config(BaseModel):
     # Paths
-    MODEL_PATH: str = os.getenv('MODEL_PATH', r"D:\VA_BQ\Yolo_v8\offence_detection_v2.pt")
-    XML_FOLDER: str = os.getenv('XML_FOLDER', r'E:\testing')
-    IMAGE_OUTPUT_DIR: str = os.getenv('IMAGE_OUTPUT_DIR', r'E:\yolo_v8_data')
-    LOG_DIR: str = os.getenv('LOG_DIR', r'D:\VA_BQ\Yolo_v8\backend\logs')
+    MODEL_PATH: str = os.getenv('MODEL_PATH', r"D:\e-Challan\Sambalpur\yolo-v8-model_E_Challan-main\offence_detection_v2.pt")
+    XML_FOLDER: str = os.getenv('XML_FOLDER', r"D:\e-Challan\Sambalpur\yolo-v8-model_E_Challan-main\XML_In")
+    IMAGE_OUTPUT_DIR: str = os.getenv('IMAGE_OUTPUT_DIR', r"D:\e-Challan\Sambalpur\yolo-v8-model_E_Challan-main\offence_images")
+    LOG_DIR: str = os.getenv('LOG_DIR', r"D:\e-Challan\Sambalpur\yolo-v8-model_E_Challan-main\Backend\logs")
     
     # SQL Server
     SSMS_SERVER: str = os.getenv('SSMS_SERVER', 'ALPR-SERVER\\SQLEXPRESS')
@@ -35,7 +35,7 @@ class Config(BaseModel):
     # Scheduler
     SCHEDULE_INTERVAL_MINUTES: int = int(os.getenv('SCHEDULE_INTERVAL_MINUTES', '60'))
 
-    # RabbitMQ
+    # RabbitMQ (Unused in API)
     RMQ_HOST: str = "localhost"
     RMQ_USER: str = "alpruser"
     RMQ_PASSWORD: str = "vlaccess123"
@@ -47,8 +47,11 @@ class Config(BaseModel):
 
     def ensure_directories(self):
         """Create necessary directories if they don't exist."""
-        Path(self.IMAGE_OUTPUT_DIR).mkdir(parents=True, exist_ok=True)
-        Path(self.LOG_DIR).mkdir(parents=True, exist_ok=True)
+        for path_str in [self.IMAGE_OUTPUT_DIR, self.LOG_DIR]:
+            try:
+                Path(path_str).mkdir(parents=True, exist_ok=True)
+            except Exception as e:
+                print(f"Warning: Could not create directory {path_str}: {e}")
 
 config = Config()
 config.ensure_directories()
