@@ -42,3 +42,23 @@
 2026-01-14 11:30:17,338 - core.database - INFO - MySQL pool closed
 2026-01-14 11:30:17,338 - core.service - INFO - Service cleanup complete
 2026-01-14 11:30:17,338 - __main__ - INFO - API service stopped
+2026-01-14 11:30:26,798 - core.service - INFO - Initializing Violation Detection Service...
+2026-01-14 11:30:26,884 - core.detector - INFO - YOLO model loaded from D:\e-Challan\Sambalpur\yolo-v8-model_E_Challan-main\offence_detection_v2.pt
+2026-01-14 11:30:43,236 - core.database - WARNING - SQL Server connection failed (SSMS attributes will be unavailable): ('08001', '[08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]SQL Server does not exist or access denied. (17) (SQLDriverConnect); [08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]ConnectionOpen (Connect()). (53); [08001] [Microsoft][ODBC SQL Server Driver]Invalid connection string attribute (0)')
+2026-01-14 11:30:43,238 - core.database - INFO - MySQL connection pool created
+2026-01-14 11:30:43,238 - core.service - INFO - Service initialized successfully
+2026-01-14 11:30:43,239 - core.service - INFO - Started 4 background workers
+2026-01-14 11:30:43,239 - __main__ - INFO - API service started
+2026-01-14 11:30:43,239 - core.service - INFO - [Worker-0] Started
+2026-01-14 11:30:43,239 - core.service - INFO - [Worker-1] Started
+2026-01-14 11:30:43,239 - core.service - INFO - [Worker-2] Started
+2026-01-14 11:30:43,240 - core.service - INFO - [Worker-3] Started
+2026-01-14 11:31:33,704 - core.processor - WARNING - Could not retrieve attributes for OD15D8276 (SSMS unavailable or ID not found). Proceeding with detection anyway.
+2026-01-14 11:33:28,088 - core.processor - WARNING - Could not retrieve attributes for OD15E8867 (SSMS unavailable or ID not found). Proceeding with detection anyway.
+2026-01-14 11:33:28,225 - core.processor - INFO - Saving image to: C:\xampp\htdocs\Odisha-police-sambalpur\backend\web\offence-images\OD15E8867_context.jpg
+2026-01-14 11:33:28,253 - core.processor - INFO - Image saved successfully: OD15E8867_context.jpg
+2026-01-14 11:33:28,254 - core.processor - INFO - Saving image to: C:\xampp\htdocs\Odisha-police-sambalpur\backend\web\offence-images\OD15E8867_plate.jpg
+2026-01-14 11:33:28,257 - core.processor - INFO - Image saved successfully: OD15E8867_plate.jpg
+2026-01-14 11:33:28,274 - core.database - INFO - Violation inserted for OD15E8867
+2026-01-14 11:33:28,275 - core.processor - INFO - Violation recorded: OD15E8867 - without Helmet - HitID None
+2026-01-14 11:33:28,276 - core.service - INFO - [Worker-1] Processed: OD15E8867
